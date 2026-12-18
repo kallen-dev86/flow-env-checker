@@ -1,0 +1,11 @@
+# kallen-dev86 local ignores (26b303)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
