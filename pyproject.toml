@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-env-checker"
+version = "0.3.3"
+description = "Lightweight Python CLI utility (26b303) for env checker with clean stdout formatting."
+authors = [{ name = "kallen-dev86" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
